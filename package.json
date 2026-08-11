@@ -1,0 +1,9 @@
+{
+  "name": "juntos-cambiamos-el-mundo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mockup estático — Fase 3. Un proyecto de Testeha Estudio.",
+  "scripts": {
+    "dev": "npx serve . -l 3000"
+  }
+}
