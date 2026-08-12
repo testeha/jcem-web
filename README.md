@@ -33,6 +33,16 @@ npx serve . -l 3000
 
 Abre `http://localhost:3000`. (Alternativa: extensión "Live Server" de VS Code, clic derecho sobre `index.html` → "Open with Live Server".)
 
+## Descargar las imágenes reales de cada historia
+
+Las 24 fichas tienen ya insertado el `<img>` apuntando a `assets/historias/{slug}.ext`, con el color de categoría como fallback mientras el archivo no existe. Para traer las fotos reales desde WordPress:
+
+```bash
+node scripts/download-images.mjs
+```
+
+Requiere Node 18+ (usa `fetch` nativo). Descarga las 24 imágenes destacadas directamente desde `juntoscambiamoselmundo.com` a `assets/historias/`. Solo funciona desde tu ordenador (yo no tengo acceso de red a tu dominio desde el chat), y solo hace falta ejecutarlo una vez.
+
 ## Subir a GitHub
 
 ```bash
