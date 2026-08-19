@@ -568,3 +568,37 @@
 
   .story-photo{border-radius:var(--radius-l);aspect-ratio:16/9;overflow:hidden;margin:0 4px 32px;background:var(--cream-card);box-shadow:0 20px 44px -26px rgba(17,17,17,.25);}
   .story-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+
+  /* ============ v2: header fijo, hero 100vh, fade-in ============ */
+  :root{ --header-h: 84px; }
+
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    display:block; padding:0;
+    background:var(--cream);
+    height:var(--header-h);
+    border-bottom:1px solid transparent;
+    transition:border-color .25s ease, box-shadow .25s ease;
+  }
+  header.scrolled{
+    border-bottom-color:rgba(17,17,17,.08);
+    box-shadow:0 8px 24px -18px rgba(17,17,17,.25);
+  }
+  .header-inner{
+    max-width:1180px; margin:0 auto; height:100%;
+    padding:0 28px;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  body{ padding-top:var(--header-h); }
+  .page{ padding-top:0; }
+
+  /* hero ocupa el resto del primer viewport (header + hero = 100vh) */
+  .hero{ min-height:calc(100vh - var(--header-h)); padding-top:24px; padding-bottom:24px; align-content:center; }
+  #historias{ scroll-margin-top:calc(var(--header-h) + 28px); }
+
+  /* fade-in al hacer scroll */
+  .reveal{ opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.revealed{ opacity:1; transform:translateY(0); }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1; transform:none; transition:none; }
+  }
