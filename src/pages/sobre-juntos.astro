@@ -5,7 +5,7 @@ import { getEntry } from 'astro:content';
 import '../styles/pages.css';
 const all = await historias();
 const p = (await getEntry('paginas', 'sobre-juntos')).data;
-const logos = p.images.filter(f => /\.png$/.test(f) && has(f));
+import G from '../data/gracias.json';
 ---
 <Base title="Sobre Juntos · Juntos Cambiamos el Mundo" description="Juntos Cambiamos el Mundo fue la parte más humana y social de Testeha: un archivo de historias y voces recogidas entre 2019 y 2024.">
 <main class="pg">
@@ -23,11 +23,12 @@ const logos = p.images.filter(f => /\.png$/.test(f) && has(f));
       {SECCIONES.map(s => <li><a href={`/categoria/${s.slug}/`}>{s.name}<span>{all.filter(h => h.sectionSlug === s.slug).length} historias</span></a></li>)}
     </ul>
   </section>
-  {logos.length > 0 && (
-  <section class="wrap"><div class="logos">
-    <h2 class="disp">Caminaron con Juntos</h2>
-    <ul>{logos.map(l => <li><img src={l} alt="" loading="lazy" /></li>)}</ul>
-  </div></section>)}
+  <section class="wrap"><div class="thanks">
+    <h2 class="disp">Gracias a quienes nos prestaron su voz</h2>
+    <p class="nota">Con el cargo o el proyecto que tenían cuando hablamos.</p>
+    <ul class="voces">{G.personas.map(([n, r, s]) => <li><a href={`/${s}/`}><b>{n}</b><span>{r}</span></a></li>)}</ul>
+    <p class="ent"><span>Y a las entidades que nos abrieron sus puertas:</span> {G.entidades.map(([n, s], i) => <><a href={`/${s}/`}>{n}</a>{i < G.entidades.length - 1 ? ' · ' : '.'}</>)}</p>
+  </div></section>
   <section class="wrap closing">
     <p class="hand">Gracias por escuchar.</p>
     <a class="tl" href="https://testeha.com">Conocer Testeha</a>
