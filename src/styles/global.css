@@ -206,3 +206,4 @@ footer .sign a:hover{color:var(--mag-ink);text-decoration-color:currentColor}
 footer .legal{justify-content:flex-start;display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px;font-size:14px}
 footer .legal a{color:var(--mute);text-decoration:none;padding:8px 0}
 footer .legal a:hover{color:var(--mag-ink)}
+.yt-note{font-size:14px;color:var(--mute);margin:12px 0;max-width:46em}.yt-note a{color:inherit;text-underline-offset:4px}

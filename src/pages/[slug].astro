@@ -75,6 +75,7 @@ const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IM
   {h.video.length > 0 && (
   <section class="st-vid wrap">
     {h.video.map(u => { const id = ytid(u); return id ? <div class="vbox" data-id={id}><button type="button" class="vplay" aria-label="Ver el vídeo"><img src={POSTER[id] || hero} alt="" loading="lazy" /><span class="ic" aria-hidden="true"></span></button></div> : <p><a class="tl" href={u}>Ver el vídeo</a></p>; })}
+    <p class="yt-note">El vídeo se carga desde YouTube solo al pulsar reproducir; entonces YouTube puede instalar sus cookies. <a href="/politica-de-cookies/">Más información</a>.</p>
   </section>)}
 
   {(h.indice || h.temas_html) && (
