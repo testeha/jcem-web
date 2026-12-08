@@ -203,3 +203,6 @@ footer .sign a:hover{color:var(--mag-ink);text-decoration-color:currentColor}
  .list a{grid-template-columns:minmax(0,1fr)}.list .meta{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.js .say blockquote{opacity:1;transform:none}}
+footer .legal{justify-content:flex-start;display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px;font-size:14px}
+footer .legal a{color:var(--mute);text-decoration:none;padding:8px 0}
+footer .legal a:hover{color:var(--mag-ink)}

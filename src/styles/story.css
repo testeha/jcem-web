@@ -104,3 +104,13 @@
  .st-notes{border-radius:0;margin-left:0;margin-right:0}
 }
 @media(prefers-reduced-motion:reduce){.js .st-open .sq{animation:none;opacity:1;transform:none}}
+/* tarjetas de enlace (campañas) */
+.lcards{list-style:none;margin:1.4em 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.lcards a{display:block;text-decoration:none;border-top:1px solid var(--line);padding-top:14px}
+.lcards img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);margin-bottom:12px}
+.lcards small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.lcards b{display:block;font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:22px;line-height:1.15;transition:color .8s var(--ease)}
+.lcards .d{display:block;font-size:15px;line-height:1.5;color:var(--mute);margin-top:8px}
+.lcards a:hover b{color:var(--mag-ink)}
+@media(max-width:600px){.lcards{grid-template-columns:minmax(0,1fr)}}
+.card.noimg{grid-template-columns:minmax(0,1fr)}

@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { SECCIONES } from '../lib/archivo.js';
+import '../styles/pages.css';
+---
+<Base title="Página no encontrada · Juntos Cambiamos el Mundo">
+<main class="pg"><section class="wrap">
+  <p class="kick">Error 404</p>
+  <h1 class="disp">Esta página no está en el archivo</h1>
+  <p class="lead">Puede que la dirección haya cambiado. Las historias siguen aquí:</p>
+  <nav class="chips" aria-label="Secciones"><a href="/">Inicio</a>{SECCIONES.map(s => <a href={`/categoria/${s.slug}/`}>{s.name}</a>)}</nav>
+</section></main>
+</Base>

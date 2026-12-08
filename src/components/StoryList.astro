@@ -1,0 +1,12 @@
+---
+import { thumb, plain, fecha } from '../lib/archivo.js';
+interface Props { items: any[] }
+const { items } = Astro.props;
+---
+<ul class="slist">
+  {items.map(h => { const t = thumb(h); return (
+  <li><a href={`/${h.slug}/`}>
+    <span class="ph">{t ? <img src={t} alt="" loading="lazy" /> : <span class="hash" aria-hidden="true">#</span>}</span>
+    <span class="tx"><small>{h.section} · {fecha(h.date)}</small><b>{plain(h.title)}</b>{h.excerpt && <span class="ex">{h.excerpt}</span>}</span>
+  </a></li>); })}
+</ul>

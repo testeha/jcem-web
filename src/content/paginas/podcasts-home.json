@@ -1,0 +1,53 @@
+{
+ "title": "Inicio",
+ "slug": "podcasts-home",
+ "date": "2019-09-07",
+ "section": "",
+ "sectionSlug": "",
+ "tags": [],
+ "description": "Juntos Cambiamos el Mundo es un espacio de encuentro donde compartir historias y experiencias diversas que muestran otra cara de la realidad.",
+ "excerpt": "",
+ "image": "/uploads/2019/12/JCM_cuadrado_gente.png",
+ "quote": "",
+ "audio": "",
+ "duration": "",
+ "spotify": "",
+ "video": [],
+ "gallery": [],
+ "images": [
+  "/uploads/2019/12/JCM_cuadrado_gente.png"
+ ],
+ "indice": "",
+ "temas_html": "",
+ "extra": [],
+ "blocks": [
+  {
+   "k": "t",
+   "v": "<p>Comunicación con enfoque social</p>"
+  },
+  {
+   "k": "t",
+   "v": "<p>Comunicación con enfoque social</p>"
+  },
+  {
+   "k": "h",
+   "v": "Juntos Cambiamos el Mundo"
+  },
+  {
+   "k": "t",
+   "v": "<p><strong>Comunicación para cambiar el mundo</strong>. Te acompañamos en la creación y en el desarrollo de la comunicación de tu proyecto social. Servicios para ONGs, fundaciones, empresas o proyectos\nque quieran poner en valor su parte social y más humana.</p>"
+  },
+  {
+   "k": "t",
+   "v": "<p><strong>También contamos historias. </strong>Porque nos gusta compartir proyectos y personas interesantes y motivadores.</p>"
+  },
+  {
+   "k": "t",
+   "v": "<h3>También disponible en</h3>"
+  },
+  {
+   "k": "t",
+   "v": "<p>Spotify</p>"
+  }
+ ]
+}

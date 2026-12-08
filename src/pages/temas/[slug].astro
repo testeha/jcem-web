@@ -1,0 +1,10 @@
+---
+import ListPage from '../../components/ListPage.astro';
+import { historias, TEMAS } from '../../lib/archivo.js';
+export async function getStaticPaths() {
+  const all = await historias();
+  return TEMAS.map(t => ({ params: { slug: t.slug }, props: { t, items: all.filter(h => h.tags.some(x => x.slug === t.slug)) } }));
+}
+const { t, items } = Astro.props;
+---
+<ListPage kind="Tema" name={t.name} items={items} current={t.slug} list="tema" />

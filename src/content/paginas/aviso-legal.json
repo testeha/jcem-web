@@ -1,0 +1,27 @@
+{
+ "title": "Aviso legal",
+ "slug": "aviso-legal",
+ "date": "2023-12-07",
+ "section": "",
+ "sectionSlug": "",
+ "tags": [],
+ "description": "",
+ "excerpt": "",
+ "image": "",
+ "quote": "",
+ "audio": "",
+ "duration": "",
+ "spotify": "",
+ "video": [],
+ "gallery": [],
+ "images": [],
+ "indice": "",
+ "temas_html": "",
+ "extra": [],
+ "blocks": [
+  {
+   "k": "t",
+   "v": "<h3>IDENTIFICACIÓN DEL PROPIETARIO DEL WEBSITE</h3>\n<table>\n<tbody>\n<tr>\n<td><strong>Titular del Website:</strong></td>\n<td>Francisco Lorca Ruiz | DNI: 07223986P</td>\n</tr>\n<tr>\n<td><strong>Dirección:</strong></td>\n<td>C/ Bravo Murillo 72 7º B, 28003, Madrid</td>\n</tr>\n<tr>\n<td><strong>Contacto:</strong></td>\n<td>Tel.: 623 19 29 15\nEmail: hola@juntoscambiamoselmundo.org</td>\n</tr>\n</tbody>\n</table>"
+  }
+ ]
+}

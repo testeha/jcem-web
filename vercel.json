@@ -1,4 +1,31 @@
 {
   "framework": "astro",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/portfolio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/podcasts-home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/archivo-sonoro-de-la-cuarentena/",
+      "destination": "/categoria/archivo-sonoro-de-la-pandemia/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:s/",
+      "destination": "/categoria/:s/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:s/",
+      "destination": "/temas/:s/",
+      "permanent": true
+    }
+  ]
 }

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import StoryList from './StoryList.astro';
+import { SECCIONES, TEMAS } from '../lib/archivo.js';
+import '../styles/pages.css';
+interface Props { kind: string; name: string; items: any[]; current: string; list: 'sec' | 'tema' }
+const { kind, name, items, current, list } = Astro.props;
+const n = items.length;
+---
+<Base title={`${name} · Juntos Cambiamos el Mundo`} description={`${kind} ${name}: ${n} ${n === 1 ? 'historia' : 'historias'} del archivo de Juntos Cambiamos el Mundo (2019–2024).`}>
+<main class="pg">
+  <section class="wrap pg-top">
+    <p class="kick">{kind}</p>
+    <h1 class="disp">{name}</h1>
+    <p class="cnt">{n} {n === 1 ? 'historia' : 'historias'} del archivo</p>
+    <nav class="chips" aria-label={list === 'sec' ? 'Secciones' : 'Temas'}>
+      {(list === 'sec' ? SECCIONES.map(s => [`/categoria/${s.slug}/`, s.name, s.slug]) : TEMAS.map(t => [`/temas/${t.slug}/`, t.name, t.slug]))
+        .map(([href, label, slug]) => <a href={href} aria-current={slug === current ? 'page' : undefined}>{label}</a>)}
+    </nav>
+  </section>
+  <section class="wrap"><StoryList items={items} /></section>
+</main>
+</Base>

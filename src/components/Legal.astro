@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { getEntry } from 'astro:content';
+import '../styles/pages.css';
+interface Props { slug: string; title: string }
+const { slug, title } = Astro.props;
+const p = (await getEntry('paginas', slug)).data;
+// Texto legal tal cual estaba en WordPress (pendiente de revisar para el archivo cerrado).
+const html = p.blocks.map(b => b.k === 'h' ? `<h2>${b.v}</h2>` : b.v).join('\n').replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>');
+---
+<Base title={`${title} · Juntos Cambiamos el Mundo`} description={`${title} de Juntos Cambiamos el Mundo.`}>
+<main class="pg"><section class="wrap">
+  <p class="kick">Información legal</p>
+  <h1 class="disp">{title}</h1>
+  <div class="prose" set:html={html} />
+</section></main>
+</Base>

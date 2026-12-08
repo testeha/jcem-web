@@ -30,7 +30,67 @@
  "blocks": [
   {
    "k": "t",
-   "v": ""
+   "v": "<p>La <a href=\"https://achalay.es/accion-social-madrid/\">asociación Achalay</a> tiene un centro en el distrito de San Blas-Canillejas en Madrid donde atiende a familias, jóvenes y niños en situación de exclusión social. Durante la pandemia por COVID19, muchas de estas personas perdieron sus (escasas) recursos al no poder salir a la calle. <strong>Muchas familias vieron agravada una situación ya de por si precaria</strong>: cierres de negocios, despidos, dificultades para llegar a fin de mes, para pagar los suministros básicos o para poder comprar alimentos de primera necesidad. Con la suspensión de las clases presenciales y la educación online, la brecha digital fue creciendo entre las familias con menos recursos. La red vecinal y el apoyo de organizaciones ha sido la clave para que puedan salir adelante.</p>"
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Emergencia Coronavirus. Necesitamos tu ayuda. Colabora con Achalay",
+    "date": "28 MARZO 2020",
+    "text": "Ayúdanos a llegar a las familias más vulnerables, se encuentran en situación de pobreza y exclusión social. Necesitan apoyo urgente. Emergencia Coronavirus",
+    "link": "https://achalay.es/emergencia-coronavirus/",
+    "img": "/uploads/2023/12/achalay_emergencia_covid.jpg"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Achalay y la pandemia por el coronavirus",
+    "date": "1 ABRIL 2020",
+    "text": "Esta pandemia por COVID-19 que estamos viviendo a nivel global también está afectando al trabajo que venimos realizando en Achalay, lo que ha supuesto que nos tengamos que adaptar a la nueva situación a la vez que plantearnos nuevos retos",
+    "link": "https://achalay.es/achalay-y-la-pandemia-por-el-coronavirus/",
+    "img": "/uploads/2023/12/achalay-coronavirus-1.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Consecuencias de la crisis del coronavirus. Aumenta el número de personas en riesgo de exclusión social",
+    "date": "3 MAYO 2020",
+    "text": "La realidad de la crisis económica por el coronavirus. Aumenta el número de personas en riesgo de exclusión social. Los más perjudicados: mujeres, jóvenes y mayores de 45 años",
+    "link": "https://achalay.es/crisis-del-coronavirus/",
+    "img": "/uploads/2023/12/crisis_coronavirus_achalay.jpg"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "La red vecinal es indispensable cuando la crisis no afecta a todos por igua",
+    "date": "5 MAYO 2020",
+    "text": "La red vecinal y el espírtu solidario son, en época de crisis, una esperanza y un alivio para muchos vecinos y vecinas en riesgo de exclusión social en el distrito de San Blas en Madrid",
+    "link": "https://achalay.es/red-vecinal/",
+    "img": "/uploads/2023/12/redvecinal_Achalay.jpg"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "La opinión de los propios vecinos y comercios de San Blas: «El futuro se presenta bastante complicado»",
+    "date": "12 MAYO 2020",
+    "text": "Hogares de San Blas y de otras partes de Madrid que nunca se previó que fuesen a caer en una situación de vulnerabilidad están recurriendo a la ayuda de asociaciones y entidades para poder sobrevivir",
+    "link": "https://achalay.es/san-blas-madrid/",
+    "img": "/uploads/2023/12/achalay_sanblas_crisis.jpg"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Las heridas que nos deja la crisis de la COVID19",
+    "date": "3 JUNIO 2020",
+    "text": "Las heridas que deja la crisis económica consecuencia de la COVID19, están incidiendo en muchas familias que todavía sufren las consecuencias de la crisis de 2008",
+    "link": "https://achalay.es/heridas-que-deja-la-crisis/",
+    "img": "/uploads/2023/12/heridas_que_deja_la_crisis_achalay.jpg"
+   }
   }
  ]
 }

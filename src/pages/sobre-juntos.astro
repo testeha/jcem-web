@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { historias, SECCIONES, has } from '../lib/archivo.js';
+import { getEntry } from 'astro:content';
+import '../styles/pages.css';
+const all = await historias();
+const p = (await getEntry('paginas', 'sobre-juntos')).data;
+const logos = p.images.filter(f => /\.png$/.test(f) && has(f));
+---
+<Base title="Sobre Juntos · Juntos Cambiamos el Mundo" description="Juntos Cambiamos el Mundo fue la parte más humana y social de Testeha: un archivo de historias y voces recogidas entre 2019 y 2024.">
+<main class="pg">
+  <section class="wrap">
+    <p class="kick">Sobre Juntos</p>
+    <h1 class="disp">Juntos cambiamos el mundo</h1>
+    <p class="lead">Juntos Cambiamos el Mundo es la parte más humana y centrada en el ámbito social de Testeha.</p>
+  </section>
+  <section class="wrap about">
+    <div>
+      <p>Entre 2019 y 2024 recogimos aquí historias de personas, entidades del tercer sector y empresas que quieren poner en valor su parte social y más humana, y un archivo sonoro grabado durante la pandemia.</p>
+      <p>Juntos cerró su recorrido en 2024. Las voces siguen aquí, y en Testeha seguimos escuchando.</p>
+    </div>
+    <ul class="secs">
+      {SECCIONES.map(s => <li><a href={`/categoria/${s.slug}/`}>{s.name}<span>{all.filter(h => h.sectionSlug === s.slug).length} historias</span></a></li>)}
+    </ul>
+  </section>
+  {logos.length > 0 && (
+  <section class="wrap"><div class="logos">
+    <h2 class="disp">Caminaron con Juntos</h2>
+    <ul>{logos.map(l => <li><img src={l} alt="" loading="lazy" /></li>)}</ul>
+  </div></section>)}
+  <section class="wrap closing">
+    <p class="hand">Gracias por escuchar.</p>
+    <a class="tl" href="https://testeha.com">Conocer Testeha</a>
+  </section>
+</main>
+</Base>

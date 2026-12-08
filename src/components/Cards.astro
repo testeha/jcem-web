@@ -1,0 +1,12 @@
+---
+import { has } from '../lib/archivo.js';
+interface Props { items: { title: string; date: string; text: string; link: string; img: string }[] }
+const { items } = Astro.props;
+---
+<ul class="lcards">
+  {items.map(c => (
+  <li><a href={c.link} rel="noopener">
+    {has(c.img) && <img src={c.img} alt="" loading="lazy" />}
+    <span>{c.date && <small>{c.date}</small>}<b>{c.title}</b>{c.text && <span class="d">{c.text}</span>}</span>
+  </a></li>))}
+</ul>

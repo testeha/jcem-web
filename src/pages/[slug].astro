@@ -6,11 +6,8 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import voces from '../data/voces.json';
 import '../styles/story.css';
-import fs from 'node:fs';
-// Mientras no llegue el zip de wp-content/uploads, solo se usan las fotos que ya están en public/.
-const has = (f) => !!f && fs.existsSync('public' + f);
-const IMG = {'pablo-garcia-menchen':'pablo','arantxa-garay-gordovil':'arantxa','demetrius-demetrio':'demetrius','mara-zabala':'mara','lucio-fernandez':'lucio','the-circular-project-shop':'circular','fama-sofas':'fama','comunidad-de-sant-egidio':'santegidio','eva-riol':'eva','maria-vano':'maria','alessandro-iannini':'alessandro','les-ibanez':'les','julen-garcia':'julen','angel-camino-lamelas-vivir-al-servicio-de-la-comunidad':'angel-camino','remedios-sanchez-angel-linares-inteligencia-artificial':'angel-linares'};
-const pic = (x) => has(x.image) ? x.image : IMG[x.slug] ? (has(`/img/${IMG[x.slug]}-2.webp`) ? `/img/${IMG[x.slug]}-2.webp` : `/img/${IMG[x.slug]}.webp`) : '';
+import { has, IMG, pic } from '../lib/archivo.js';
+import Cards from '../components/Cards.astro';
 
 export async function getStaticPaths() {
   const all = (await getCollection('historias')).map(e => e.data).sort((a, b) => a.date.localeCompare(b.date));
@@ -22,9 +19,11 @@ const TAGS = ['brasil','campanas','diversidad','exclusion-social','infancia','pa
 // enlaces internos de WordPress que apuntaban a /<tema>/ (hoy 404) pasan a /temas/<tema>/
 const fix = (html = '') => html.replace(/href="\/([a-z-]+)\/"/g, (m, s) => TAGS.includes(s) ? `href="/temas/${s}/"` : m)
   .replace(/ target="_blank"/g, '').replace(/<a href="http/g, '<a rel="noopener" href="http');
+const isQ = /^\s*[“"«]/.test(h.title);
 const title = h.title.replace(/[“”«»"]/g, '').trim();
 let l1 = title, l2 = '';
-if (v.l2 && title.includes(v.l2)) { const k = title.lastIndexOf(v.l2); l1 = title.slice(0, k).trim(); l2 = title.slice(k).trim(); }
+if (!isQ) { l1 = title; l2 = ''; }
+else if (v.l2 && title.includes(v.l2)) { const k = title.lastIndexOf(v.l2); l1 = title.slice(0, k).trim(); l2 = title.slice(k).trim(); }
 else { const w = title.split(' '); const m = Math.ceil(w.length * .55); l1 = w.slice(0, m).join(' '); l2 = w.slice(m).join(' '); }
 const mark = (t) => v.clave ? t.replace(v.clave, `<em>${v.clave}</em>`) : t;
 const fecha = new Date(h.date + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -32,7 +31,8 @@ const hero = [v.foto, h.gallery[0], h.image].find(has) || pic(h);
 const fotos = [...new Set([...h.gallery, ...h.images])].filter(f => has(f) && f !== hero);
 const dur = (h.duration.match(/(\d+)\s*min\s*(\d+)/) || []).slice(1);
 const durTxt = dur.length ? `${dur[0]}:${dur[1].padStart(2, '0')}` : '';
-const blocks = h.blocks || [];
+// agrupa las tarjetas de enlace (image-box de Elementor) seguidas en un solo bloque
+const blocks = (h.blocks || []).reduce((acc, b) => { if (b.k === 'card') { const l = acc[acc.length - 1]; if (l && l.k === 'cards') l.v.push(b.v); else acc.push({ k: 'cards', v: [b.v] }); } else acc.push(b); return acc; }, []);
 const cut = Math.min(2, blocks.length);
 const ytid = (u) => (u.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
 const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IMG[x.slug]}.webp` : pic(x);
@@ -41,7 +41,7 @@ const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IM
 <main class="st">
   <section class="st-open wrap">
     <p class="kick"><a href={`/categoria/${h.sectionSlug}/`}>{h.section}</a> · {fecha}</p>
-    <h1 class="disp sq"><span class="q">“</span><Fragment set:html={mark(l1)} /> {l2 && <span class="l2"><Fragment set:html={mark(l2)} /><span class="q">”</span></span>}</h1>
+    <h1 class="disp sq">{isQ && <span class="q">“</span>}<Fragment set:html={mark(l1)} /> {l2 && <span class="l2"><Fragment set:html={mark(l2)} />{isQ && <span class="q">”</span>}</span>}</h1>
     {v.nombre && <p class="who"><b>— {v.nombre}</b>{v.papel && <small>{v.papel}</small>}</p>}
   </section>
 
@@ -65,9 +65,9 @@ const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IM
       {h.tags.length > 0 && <p><span>Temas</span>{h.tags.map((t, i) => <><a href={`/temas/${t.slug}/`}>{t.name}</a>{i < h.tags.length - 1 && ', '}</>)}</p>}
     </aside>
     <div class="txt">
-      {blocks.slice(0, cut).map(b => b.k === 'h' ? <h2 class="disp">{b.v}</h2> : <Fragment set:html={fix(b.v)} />)}
+      {blocks.slice(0, cut).map(b => b.k === 'h' ? <h2 class="disp">{b.v}</h2> : b.k === 'cards' ? <Cards items={b.v} /> : <Fragment set:html={fix(b.v)} />)}
       {h.quote && <blockquote class="pull"><p><span class="q">“</span>{h.quote}<span class="q">”</span></p></blockquote>}
-      {blocks.slice(cut).map(b => b.k === 'h' ? (/^[«“"]/.test(b.v) ? <blockquote class="pull"><p>{b.v}</p></blockquote> : <h2 class="disp">{b.v}</h2>) : <Fragment set:html={fix(b.v)} />)}
+      {blocks.slice(cut).map(b => b.k === 'h' ? (/^[«“"]/.test(b.v) ? <blockquote class="pull"><p>{b.v}</p></blockquote> : <h2 class="disp">{b.v}</h2>) : b.k === 'cards' ? <Cards items={b.v} /> : <Fragment set:html={fix(b.v)} />)}
     </div>
   </section>
 
@@ -90,8 +90,8 @@ const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IM
   <nav class="st-more wrap" aria-label="Otras historias">
     <h2 class="disp">Otras voces del archivo</h2>
     <div class="pn">
-      {prev && <a href={`/${prev.slug}/`} class="card">{thumb(prev) && <img src={thumb(prev)} alt="" loading="lazy" />}<span><small>Anterior · {prev.section}</small><b>{prev.title.replace(/[“”«»"]/g, '')}</b></span></a>}
-      {next && <a href={`/${next.slug}/`} class="card">{thumb(next) && <img src={thumb(next)} alt="" loading="lazy" />}<span><small>Siguiente · {next.section}</small><b>{next.title.replace(/[“”«»"]/g, '')}</b></span></a>}
+      {prev && <a href={`/${prev.slug}/`} class={thumb(prev) ? "card" : "card noimg"}>{thumb(prev) && <img src={thumb(prev)} alt="" loading="lazy" />}<span><small>Anterior · {prev.section}</small><b>{prev.title.replace(/[“”«»"]/g, '')}</b></span></a>}
+      {next && <a href={`/${next.slug}/`} class={thumb(next) ? "card" : "card noimg"}>{thumb(next) && <img src={thumb(next)} alt="" loading="lazy" />}<span><small>Siguiente · {next.section}</small><b>{next.title.replace(/[“”«»"]/g, '')}</b></span></a>}
     </div>
     <a class="tl" href="/#voces">Todo el archivo</a>
   </nav>

@@ -1,0 +1,42 @@
+{
+ "title": "Contacto",
+ "slug": "contacto",
+ "date": "2020-04-19",
+ "section": "",
+ "sectionSlug": "",
+ "tags": [],
+ "description": "Formulario de Contacto de Juntos Cambiamos el Mundo. Para cualquier consulta no dudes en escribirnos. Correo: hola@juntoscambiamoselmundo.com",
+ "excerpt": "",
+ "image": "/uploads/2020/04/contacto_juntoscambiamoselmundo.png",
+ "quote": "",
+ "audio": "",
+ "duration": "",
+ "spotify": "",
+ "video": [],
+ "gallery": [],
+ "images": [
+  "/uploads/2020/04/contacto_juntoscambiamoselmundo.png",
+  "/uploads/2019/11/log_JUNTOS_menu.png"
+ ],
+ "indice": "",
+ "temas_html": "",
+ "extra": [],
+ "blocks": [
+  {
+   "k": "h",
+   "v": "Contáctanos"
+  },
+  {
+   "k": "h",
+   "v": "Escríbenos"
+  },
+  {
+   "k": "h",
+   "v": "Juntos cambiamos el mundo"
+  },
+  {
+   "k": "t",
+   "v": "<p>Experiencias que buscan mostrar otra cara de la realidad, poniendo el foco siempre en las personas.</p>"
+  }
+ ]
+}

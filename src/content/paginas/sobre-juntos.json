@@ -1,0 +1,223 @@
+{
+ "title": "Sobre Juntos",
+ "slug": "sobre-juntos",
+ "date": "2019-11-19",
+ "section": "",
+ "sectionSlug": "",
+ "tags": [],
+ "description": "El Equipo de Juntos Cambiamos el Mundo lo forman Rocío Periago y Francisco Lorca. Buscamos compartir historias de personas interesantes de conocer",
+ "excerpt": "",
+ "image": "/uploads/2020/04/juntoscambiamoselmundo_acercade.jpg",
+ "quote": "",
+ "audio": "",
+ "duration": "",
+ "spotify": "",
+ "video": [],
+ "gallery": [],
+ "images": [
+  "/uploads/2020/05/ciudades_visibles_home_2.jpg",
+  "/uploads/2023/12/achalay.png",
+  "/uploads/2023/12/malan.png",
+  "/uploads/2023/12/hope_emeka.png",
+  "/uploads/2023/12/miras.png",
+  "/uploads/2026/04/santegidio_1.png",
+  "/uploads/2026/04/osa_ordensanagustin_1.png",
+  "/uploads/2026/04/archidiocesis_madrid_1.png",
+  "/uploads/2026/04/agenciabis_logo.png",
+  "/uploads/2026/04/beyondlikes_1.png",
+  "/uploads/2026/04/asociacion_promesas_1.png",
+  "/uploads/2026/04/jjr_saetrading_1.png",
+  "/uploads/2026/04/angellinares_1.png"
+ ],
+ "indice": "",
+ "temas_html": "",
+ "extra": [],
+ "blocks": [
+  {
+   "k": "h",
+   "v": "Juntos cambiamos el mundo"
+  },
+  {
+   "k": "h",
+   "v": "Comunicación con enfoque social"
+  },
+  {
+   "k": "t",
+   "v": "<p>Juntos Cambiamos el Mundo es la parte más humana y centrada en el ámbito social de <a href=\"https://testeha.com/\">Testeha</a>.</p>"
+  },
+  {
+   "k": "t",
+   "v": "<p><strong>Contar historias para cambiar el mundo</strong>. Te acompañamos en la reación y en el desarrollo de la comunicación de tu proyecto social. Servicios para el tercer sector, fundaciones, empresas o proyectos que quieran poner en valor su parte social y más humana.</p>"
+  },
+  {
+   "k": "h",
+   "v": "Qué hacemos"
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Identidad corporativa",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/11_branding.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Diseño y desarrollo web",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/1_web-design.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Estrategia de comunicación",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/2_marketing_estrategia.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Storytelling",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/3_storytelling.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Plan de comunicación",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/4_plan_comunicacion.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Campañas y notas de prensa",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/6_campanas_comunicacion.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Gestión de redes sociales",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/13_publicidad_online.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Email marketing",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/7_email_marketing.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Posicionamiento SEO",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/5_seo.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Ecommerce",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/10_ecommerce.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Publicidad online",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/13_publicidad_online.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Fotografía y video",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/12_fotografia_video.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Podcast",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2024/01/15_podcast.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Analítica web",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/9_analytics.png"
+   }
+  },
+  {
+   "k": "card",
+   "v": {
+    "title": "Mantenimiento y seguridad",
+    "date": "",
+    "text": "",
+    "link": "",
+    "img": "/uploads/2023/12/14_mantenimient_seguridad.png"
+   }
+  },
+  {
+   "k": "t",
+   "v": "<p>Cuéntanos tu proyecto, la idea que tienes en mente y juntos trabajaremos en darle forma para\nque muestre tus valores y lo que quieres compartir con tu marca. Te acompañaremos todo el\nproceso para crear ese espacio que se ajuste a lo que realmente necesitas. Crearemos juntos el\ncontenido para contar la historia que buscas con nuestras herramientas.</p>"
+  },
+  {
+   "k": "t",
+   "v": "<p>Creemos en una forma diferente de hacer las cosas. Nos gusta rodearnos de personas que\nsuman y siempre estamos dispuestos a aprender. Y sobre todo, nos gusta contar historias que\ngeneren un impacto positivo. Mejorar la realidad en que vivimos es algo inherente a nuestra\nforma de ser y sabemos que juntos podemos cambiar el mundo. ¡Estamos deseando\nconocerte!</p>"
+  },
+  {
+   "k": "t",
+   "v": "<p><a href=\"mailto:hola@juntoscambiamoselmundo.com\" id=\"contact_about\">hola@juntoscambiamoselmundo.com</a></p>"
+  },
+  {
+   "k": "h",
+   "v": "Ya confían en Juntos"
+  }
+ ]
+}
