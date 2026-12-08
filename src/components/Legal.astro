@@ -4,9 +4,10 @@ import { getEntry } from 'astro:content';
 import '../styles/pages.css';
 interface Props { slug: string; title: string }
 const { slug, title } = Astro.props;
+import { CORREO } from '../lib/archivo.js';
 const p = (await getEntry('paginas', slug)).data;
 // Texto legal tal cual estaba en WordPress (pendiente de revisar para el archivo cerrado).
-const html = p.blocks.map(b => b.k === 'h' ? `<h2>${b.v}</h2>` : b.v).join('\n').replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>');
+const html = p.blocks.map(b => b.k === 'h' ? `<h2>${b.v}</h2>` : b.v).join('\n').replace(/hola@juntoscambiamoselmundo\.(org|com)/g, CORREO).replace(/www\.juntoscambiamoselmundo\.org/g, 'juntoscambiamoselmundo.com').replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>');
 ---
 <Base title={`${title} · Juntos Cambiamos el Mundo`} description={`${title} de Juntos Cambiamos el Mundo.`}>
 <main class="pg"><section class="wrap">

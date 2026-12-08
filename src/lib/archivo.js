@@ -17,3 +17,6 @@ export const TEMAS = [
   ['brasil','Brasil'],['campanas','Campañas'],['diversidad','Diversidad'],['exclusion-social','Exclusión social'],['infancia','Infancia'],
   ['pandemia','Pandemia'],['podcast','Podcast'],['responsabilidad-social','Responsabilidad social'],['sostenibilidad','Sostenibilidad'],['video','Video']
 ].map(([slug, name]) => ({ slug, name }));
+
+// Correo único de contacto de la familia Testeha (Francisco, 08/12/2026). Sin formulario.
+export const CORREO = 'hola@testeha.com';

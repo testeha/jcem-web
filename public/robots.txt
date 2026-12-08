@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juntoscambiamoselmundo.com/sitemap-index.xml
