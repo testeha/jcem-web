@@ -1,0 +1,165 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base>
+<main id="inicio">
+ <div id="says"></div>
+
+ <section class="manif" aria-labelledby="man-t">
+  <div class="wrap">
+   <h2 id="man-t" class="disp">Juntos Cambiamos el Mundo es un archivo de <em>voces</em> que cuentan cómo se cambia el mundo de cerca.</h2>
+   <div>
+    <p>Entre 2019 y 2024 escuchamos a personas del tercer sector, de empresas que apuestan por hacer bien las cosas y a artistas que, durante el confinamiento, nos prestaron su música, su poesía y sus fotos.</p>
+    <a class="tl" href="#voces">Recorrer el archivo</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="voices" id="voces" aria-labelledby="voc-t">
+  <div class="wrap">
+   <div class="vhead">
+    <h2 id="voc-t" class="disp">12 historias y 12 voces del archivo sonoro</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por sección"></div>
+   </div>
+   <ul class="list" id="list"></ul>
+  </div>
+ </section>
+
+ <section class="sound" id="sonido" aria-labelledby="son-t">
+  <div class="wrap">
+   <h2 id="son-t" class="disp">Primavera de 2020.<br><span>Doce voces desde casa.</span></h2>
+   <p class="lead">Durante el confinamiento invitamos a músicos, fotógrafas, poetas y artistas a compartir cómo estaban viviendo esos meses. Un pequeño archivo para evadirse del ruido de fuera y coger fuerzas.</p>
+   <article class="ep" aria-labelledby="ep-t">
+    <div class="ph"><img src="/img/julen.webp" alt="Julen García" loading="lazy"></div>
+    <div class="tx">
+     <p class="eyebrow">Episodio 01 · música</p>
+     <h3 id="ep-t" class="disp">Pa’ que te quite las penas</h3>
+     <div class="wave" id="wave" aria-hidden="true"></div>
+     <div class="host"><span class="av"><img src="/img/julen.webp" alt="" style="object-position:38% 30%"></span><span><b>Julen García</b><span>Una voz desde casa · primavera de 2020</span></span></div>
+     <div class="listen"><a class="play" href="https://open.spotify.com/show/2dlcJTn9DGHefLAgQsYXDS"><i aria-hidden="true"></i>Escuchar ahora</a><span class="on">En Spotify</span></div>
+    </div>
+   </article>
+   <ol class="tracks" id="tracks" start="2"></ol>
+   <a class="btn" href="https://open.spotify.com/show/2dlcJTn9DGHefLAgQsYXDS">Escuchar el archivo sonoro</a>
+  </div>
+ </section>
+
+ <section class="video" id="video" aria-labelledby="vid-t">
+  <div class="wrap">
+   <h2 id="vid-t" class="disp">Ángel Camino.<br><span>Cincuenta años, cinco vídeos.</span></h2>
+   <p class="lead">En 2024, por sus bodas de oro sacerdotales, contamos en vídeo la vida de Ángel Camino Lamelas: un documental, una pieza corta y las tres celebraciones de junio.</p>
+   <article class="ep vep" aria-labelledby="doc-t">
+    <div class="ph player" id="player" data-id="d8iO-0-vNxY">
+     <button type="button" aria-label="Reproducir el documental Ángel Camino Lamelas, OSA. Vivir al servicio de la comunidad"><img src="/img/v-doc.webp" alt="" loading="lazy" style="object-position:50% 12%"></button>
+    </div>
+    <div class="tx">
+     <p class="eyebrow">Vídeo 01 · documental</p>
+     <h3 id="doc-t" class="disp">Vivir al servicio de la comunidad</h3>
+     <div class="host"><span class="av"><img src="/img/v-50.webp" alt="" style="object-position:50% 20%"></span><span><b>Ángel Camino Lamelas</b><span>Las etapas de su vida, contadas por él mismo</span></span></div>
+     <div class="listen"><button type="button" class="play" id="doc-play"><i aria-hidden="true"></i>Ver el documental</button><span class="on">27:58 · guion y producción: Juntos</span></div>
+    </div>
+   </article>
+   <ol class="vcards">
+    <li><a href="https://www.youtube.com/watch?v=qbS-jZCoijo"><span class="im"><img src="/img/v-50.webp" alt="" loading="lazy" style="object-position:50% 25%"></span><span class="ct"><span class="eyebrow">Vídeo 02 · 7:20</span><b class="disp">50 años en camino</b></span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=KhUaiU5NYe4"><span class="im"><img src="/img/vf-21.webp" alt="" loading="lazy" style="object-position:50% 40%"></span><span class="ct"><span class="eyebrow">Vídeo 03 · 22:25</span><b class="disp">Bodas de oro, 21 de junio</b></span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=YRNt6UHO7rc"><span class="im"><img src="/img/vf-28.webp" alt="" loading="lazy" style="object-position:62% 30%"></span><span class="ct"><span class="eyebrow">Vídeo 04 · 23:31</span><b class="disp">Bodas de oro, 28 de junio</b></span></a></li>
+    <li><a href="https://www.youtube.com/watch?v=4CMOLw45FeE"><span class="im"><img src="/img/vf-29.webp" alt="" loading="lazy" style="object-position:45% 50%"></span><span class="ct"><span class="eyebrow">Vídeo 05 · 24:03</span><b class="disp">Bodas de oro, 29 de junio</b></span></a></li>
+   </ol>
+   <a class="tl" href="https://www.youtube.com/@JuntosCambiamoselMundo">Ver el canal en YouTube</a>
+  </div>
+ </section>
+
+ <section class="themes" id="temas" aria-labelledby="tem-t">
+  <div class="wrap">
+   <p id="tem-t">De qué hablan estas voces</p>
+   <div class="tw" id="tw"></div>
+  </div>
+ </section>
+
+ <section class="yours" id="gracias" aria-labelledby="you-t">
+  <div class="wrap">
+   <div>
+   <h2 id="you-t" class="disp">Gracias por escuchar.</h2>
+   <span class="hand">Juntos cerró su recorrido en 2024. Las voces siguen aquí, y en Testeha seguimos escuchando.</span>
+   <a class="tl" href="https://testeha.com">Conocer Testeha</a>
+  </div>
+   <img class="logo-big" src="/img/juntos-gente.webp" alt="#Juntos Cambiamos el Mundo: el símbolo # formado por una multitud de personas" loading="lazy" width="820" height="820">
+  </div>
+ </section>
+</main>
+<script is:inline>
+{
+const O='https://juntoscambiamoselmundo.com';
+const POS={demetrius:'74% 30%',mayte:'88% 40%',mara:'60% 25%',arantxa:'70% 30%',circular:'58% 35%',pablo:'68% 35%',lucio:'48% 35%'};
+const SAY=[
+ ['r','No buscamos hacer asistencialismo, sino acciones que realmente puedan cambiar la vida de las personas','de una forma más <em>justa</em> y social.','Demetrius Demetrio','Educador y cocinero brasileño · enero 2020','demetrius','/demetrius-demetrio/','Acciones que cambian la vida de las personas','70% 30%'],
+ ['w','La Responsabilidad Corporativa no es hacer el bien,','sino hacer <em>bien las cosas</em>.','Mara Zabala','Responsabilidad Social Corporativa · febrero 2020','mara','/mara-zabala/','Hacer bien las cosas','60% 30%'],
+ ['a','Dedico mucho tiempo a escuchar y me he dado cuenta de que','cuando <em>escucho</em>, mis ideas y proyectos mejoran.','Arantxa Garay-Gordovil','Discapacidad intelectual · enero 2020','arantxa','/arantxa-garay-gordovil/','Cuando escucho, mis proyectos mejoran','65% 30%'],
+ ['w','La sostenibilidad es <em>mesura</em>, nos guste o no.','Tenemos que dejar de producir y consumir como lo estamos haciendo.','The Circular Project Shop','Moda sostenible · mayo 2020','circular','/the-circular-project-shop/','La sostenibilidad es mesura, nos guste o no','55% 30%']];
+document.getElementById('says').innerHTML=SAY.map((s,i)=>`<section class="say ${s[0]}" aria-label="Voz ${i+1} de ${SAY.length}"><div class="wrap qw">${i===0?'<p class="intro">Juntos Cambiamos el Mundo · historias de personas que hacen el mundo un poco más amable</p>':''}<blockquote><p class="disp"><span class="q">“</span>${s[1]} <span class="l2">${s[2]}<span class="q">”</span></span></p></blockquote><div class="who"><a class="sig" href="${O+s[6]}"><b>— ${s[3]}</b><small>${s[4]}</small></a></div></div><div class="wrap shots"><p class="note"><b>${s[7]}</b><a class="tl" href="${O+s[6]}">Leer la historia</a></p><figure><a href="${O+s[6]}" tabindex="-1" aria-hidden="true"><img class="big" src="/img/${s[5]}-2.webp" alt="" loading="lazy" style="object-position:${s[8]}"></a></figure><div class="side"><img class="det" src="/img/${s[5]}-3.webp" alt="" loading="lazy"><span class="count">${String(i+1).padStart(2,'0')} / ${String(SAY.length).padStart(2,'0')}</span></div></div></section>`).join('');
+
+
+/* el único gesto: cada frase se posa una vez al entrar en su pantalla */
+const says=document.querySelectorAll('.say');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.35});says.forEach(s=>io.observe(s))}else says.forEach(s=>s.classList.add('in'));
+
+/* cada voz cabe en la altura de la pantalla: se ajusta el tamaño de la frase, nunca el texto */
+const hd=document.querySelector('header');
+const fit=()=>{
+ document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');
+ says.forEach(sec=>{
+  const q=sec.querySelector('.disp'),w=sec.querySelector('.qw');
+  const avail=innerHeight-parseFloat(getComputedStyle(sec).paddingTop)-Math.min(32,Math.max(20,innerHeight*.03));
+  const maxW=innerWidth<600?Math.min(52,innerWidth*0.12):Math.min(92,innerWidth*0.06),minF=innerWidth<600?26:34;
+  let lo=minF,hi=Math.max(minF,maxW);
+  q.style.fontSize=hi+'px';
+  if(w.scrollHeight<=avail+1)return;
+  for(let k=0;k<14;k++){const mid=(lo+hi)/2;q.style.fontSize=mid+'px';if(w.scrollHeight<=avail+1)lo=mid;else hi=mid}
+  q.style.fontSize=lo+'px';
+ });
+};
+let lw=innerWidth,lh=innerHeight,tm;
+addEventListener('resize',()=>{if(innerWidth===lw&&Math.abs(innerHeight-lh)<90)return;lw=innerWidth;lh=innerHeight;clearTimeout(tm);tm=setTimeout(fit,150)});
+fit();if(document.fonts)document.fonts.ready.then(fit);
+
+
+const L=[
+ ['Ángel Camino Lamelas','Vivir al servicio de la comunidad','Personas','2024','/angel-camino-lamelas-vivir-al-servicio-de-la-comunidad/'],
+ ['Mayte García-Monge','Recuerdos de toda una vida dedicada a los demás','Tercer sector','2024','/recuerdos-de-toda-una-vida-dedicada-a-los-demas/'],
+ ['Reme Sánchez','IA e inteligencia emocional contra el fracaso escolar','Empresas','2024','/remedios-sanchez-angel-linares-inteligencia-artificial/'],
+ ['The Circular Project Shop','La sostenibilidad es mesura, nos guste o no','Empresas','2020','/the-circular-project-shop/'],
+ ['Comunidad de Sant Egidio','En el estado de alarma, la solidaridad no se pone en cuarentena','Tercer sector','2020','/comunidad-de-sant-egidio/'],
+ ['Fama Sofás','Una fábrica de sofás haciendo mascarillas','Empresas','2020','/fama-sofas/'],
+ ['La realidad ha cambiado para muchas personas','Ayuda a las familias más vulnerables','Tercer sector','2020','/la-realidad-ha-cambiado-para-muchas-personas-ayuda-a-las-familias-mas-vulnerables/'],
+ ['Lucio Fernández','Coherencia, sentido común y buena fe para liderar','Personas','2020','/lucio-fernandez/'],
+ ['Mara Zabala','Hacer bien las cosas','Personas','2020','/mara-zabala/'],
+ ['Demetrius Demetrio','Acciones que cambian la vida de las personas','Tercer sector','2020','/demetrius-demetrio/'],
+ ['Arantxa Garay-Gordovil','Cuando escucho, mis proyectos mejoran','Personas','2020','/arantxa-garay-gordovil/'],
+ ['Pablo García Menchén','El trato humano que das a la gente','Personas','2019','/pablo-garcia-menchen/'],
+ ['Archivo sonoro','Doce voces de la primavera de 2020','Archivo sonoro','2020','#sonido']];
+const CATS=['Todas','Personas','Tercer sector','Empresas','Archivo sonoro'];
+const list=document.getElementById('list');
+list.innerHTML=L.map(l=>`<li data-c="${l[2]}"><a href="${l[4].startsWith('#')?l[4]:O+l[4]}"><span class="n">${l[0]}</span><span class="meta">${l[2]} · ${l[3]}</span><span class="t">${l[1]}</span></a></li>`).join('');
+const F=document.getElementById('filters');
+F.innerHTML=CATS.map((c,i)=>`<button type="button" aria-pressed="${i===0}">${c}</button>`).join('');
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.textContent;list.querySelectorAll('li').forEach(li=>li.hidden=!(c==='Todas'||li.dataset.c===c))});
+
+/* una sola onda, estática y dibujada */
+let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+const n=innerWidth<600?40:72;
+document.getElementById('wave').innerHTML=Array.from({length:n},(_,i)=>`<i style="height:${Math.round((0.2+0.8*Math.abs(Math.sin(i*0.35))*(0.5+rnd()*0.5))*100)}%"></i>`).join('');
+const T=[['Julen García','Pa’ que te quite las penas · música'],['Les Ibáñez','Los abrazos prohibidos · fotografía'],['Alessandro Iannini','Corona en las calles de Madrid'],['Lucy y Rubén','Algo que Recordar'],['Carlos García','El Atlas de los Sonidos · Teotihuacán'],['Juan Miguel Fernández','Un jardín interior · fotografía'],['Sol Iametti','Aferrarse a la palabra · poesía'],['Irene Fernández','Heterotopia in the lavatory'],['Eva Riol','El desierto mauritano de la mano de una niña'],['María Vañó','La memoria de los cangrejos · poesía'],['Jaume Darbra','Música clásica para reflexionar'],['Esther Pita','La libertad cerca del mar · Cabo de Gata']];
+const AV={'Les Ibáñez':['les','50% 30%'],'Alessandro Iannini':['alessandro','45% 25%'],'Juan Miguel Fernández':['juanmiguel','50% 30%'],'Eva Riol':['eva','55% 30%'],'María Vañó':['maria','50% 35%']};
+const ini=n=>n.split(' ').filter(w=>/^[A-ZÁÉÍÓÚ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+document.getElementById('tracks').innerHTML=T.slice(1).map(t=>{const a=AV[t[0]];return `<li><span class="av">${a?`<img src="/img/${a[0]}.webp" alt="" loading="lazy" style="object-position:${a[1]}">`:`<span aria-hidden="true">${ini(t[0])}</span>`}</span><span><b>${t[0]}</b><span>${t[1]}</span></span></li>`}).join('');
+/* vídeo: el reproductor de YouTube solo se carga al pulsar */
+const pl=document.getElementById('player');
+const playDoc=()=>{pl.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${pl.dataset.id}?autoplay=1&rel=0" title="Ángel Camino Lamelas, OSA. Vivir al servicio de la comunidad" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`};
+pl.querySelector('button').addEventListener('click',playDoc);document.getElementById('doc-play').addEventListener('click',playDoc);
+
+
+const G=[['Brasil','brasil'],['Diversidad','diversidad'],['Exclusión social','exclusion-social'],['Infancia','infancia'],['Pandemia','pandemia'],['Podcast','podcast'],['Responsabilidad social','responsabilidad-social'],['Sostenibilidad','sostenibilidad'],['Vídeo','video']];
+document.getElementById('tw').innerHTML=G.map(g=>`<a href="${O}/temas/${g[1]}/">${g[0]}</a>`).join('<span aria-hidden="true">·</span>');
+}
+</script>
+</Base>
