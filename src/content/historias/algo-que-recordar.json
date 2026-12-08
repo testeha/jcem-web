@@ -3,8 +3,12 @@
  "slug": "algo-que-recordar",
  "date": "2020-05-04",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "Lucy y Rubén, de Algo que Recordar comparten su experiencia viajera y sus reflexiones para reinventarnos y salir adelante de esta situación",
  "excerpt": "¿Cómo hacer frente a la incertidumbre y adaptarnos a todos los cambios que estamos viviendo? Lucy y Rubén, de Algo que Recordar comparten su experiencia viajera y sus reflexiones para reinventarnos y salir adelante de esta situación.",

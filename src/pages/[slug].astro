@@ -1,0 +1,121 @@
+---
+// Plantilla de historia. Conserva el slug de WordPress (/demetrius-demetrio/).
+// El contenido viene tal cual del XML de WordPress (src/content/historias);
+// voces.json solo guarda decisiones de diseño: firma, corte de la cita y palabra clave.
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import voces from '../data/voces.json';
+import '../styles/story.css';
+import fs from 'node:fs';
+// Mientras no llegue el zip de wp-content/uploads, solo se usan las fotos que ya están en public/.
+const has = (f) => !!f && fs.existsSync('public' + f);
+const IMG = {'pablo-garcia-menchen':'pablo','arantxa-garay-gordovil':'arantxa','demetrius-demetrio':'demetrius','mara-zabala':'mara','lucio-fernandez':'lucio','the-circular-project-shop':'circular','fama-sofas':'fama','comunidad-de-sant-egidio':'santegidio','eva-riol':'eva','maria-vano':'maria','alessandro-iannini':'alessandro','les-ibanez':'les','julen-garcia':'julen','angel-camino-lamelas-vivir-al-servicio-de-la-comunidad':'angel-camino','remedios-sanchez-angel-linares-inteligencia-artificial':'angel-linares'};
+const pic = (x) => has(x.image) ? x.image : IMG[x.slug] ? (has(`/img/${IMG[x.slug]}-2.webp`) ? `/img/${IMG[x.slug]}-2.webp` : `/img/${IMG[x.slug]}.webp`) : '';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('historias')).map(e => e.data).sort((a, b) => a.date.localeCompare(b.date));
+  return all.map((h, i) => ({ params: { slug: h.slug }, props: { h, prev: all[i - 1] || null, next: all[i + 1] || null } }));
+}
+const { h, prev, next } = Astro.props;
+const v = voces[h.slug] || {};
+const TAGS = ['brasil','campanas','diversidad','exclusion-social','infancia','pandemia','podcast','responsabilidad-social','sostenibilidad','video'];
+// enlaces internos de WordPress que apuntaban a /<tema>/ (hoy 404) pasan a /temas/<tema>/
+const fix = (html = '') => html.replace(/href="\/([a-z-]+)\/"/g, (m, s) => TAGS.includes(s) ? `href="/temas/${s}/"` : m)
+  .replace(/ target="_blank"/g, '').replace(/<a href="http/g, '<a rel="noopener" href="http');
+const title = h.title.replace(/[“”«»"]/g, '').trim();
+let l1 = title, l2 = '';
+if (v.l2 && title.includes(v.l2)) { const k = title.lastIndexOf(v.l2); l1 = title.slice(0, k).trim(); l2 = title.slice(k).trim(); }
+else { const w = title.split(' '); const m = Math.ceil(w.length * .55); l1 = w.slice(0, m).join(' '); l2 = w.slice(m).join(' '); }
+const mark = (t) => v.clave ? t.replace(v.clave, `<em>${v.clave}</em>`) : t;
+const fecha = new Date(h.date + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const hero = [v.foto, h.gallery[0], h.image].find(has) || pic(h);
+const fotos = [...new Set([...h.gallery, ...h.images])].filter(f => has(f) && f !== hero);
+const dur = (h.duration.match(/(\d+)\s*min\s*(\d+)/) || []).slice(1);
+const durTxt = dur.length ? `${dur[0]}:${dur[1].padStart(2, '0')}` : '';
+const blocks = h.blocks || [];
+const cut = Math.min(2, blocks.length);
+const ytid = (u) => (u.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
+const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IMG[x.slug]}.webp` : pic(x);
+---
+<Base title={`${title} · Juntos Cambiamos el Mundo`} description={h.description || h.excerpt}>
+<main class="st">
+  <section class="st-open wrap">
+    <p class="kick"><a href={`/categoria/${h.sectionSlug}/`}>{h.section}</a> · {fecha}</p>
+    <h1 class="disp sq"><span class="q">“</span><Fragment set:html={mark(l1)} /> {l2 && <span class="l2"><Fragment set:html={mark(l2)} /><span class="q">”</span></span>}</h1>
+    {v.nombre && <p class="who"><b>— {v.nombre}</b>{v.papel && <small>{v.papel}</small>}</p>}
+  </section>
+
+  {hero && <figure class="st-hero wrap"><img src={hero} alt={v.nombre ? `${v.nombre}` : ''} style={v.pos ? `object-position:${v.pos}` : ''} /></figure>}
+
+  {(h.audio || h.spotify) && (
+  <section class="st-listen wrap" aria-label="Escuchar la entrevista">
+    <div class="aud" data-dur={durTxt}>
+      {h.audio && <audio preload="none" src={h.audio}></audio>}
+      <button class="btn listen-btn" type="button" aria-pressed="false"><span class="ic" aria-hidden="true"></span><span class="lb">Escuchar la entrevista</span></button>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <span class="time">{durTxt && <>0:00 / {durTxt}</>}</span>
+      {h.spotify && <a class="tl sp" href={h.spotify} rel="noopener">También disponible en Spotify</a>}
+    </div>
+  </section>)}
+
+  <section class="st-body wrap">
+    <aside class="meta">
+      {h.duration && <p><span>Duración</span>{h.duration}</p>}
+      <p><span>Sección</span><a href={`/categoria/${h.sectionSlug}/`}>{h.section}</a></p>
+      {h.tags.length > 0 && <p><span>Temas</span>{h.tags.map((t, i) => <><a href={`/temas/${t.slug}/`}>{t.name}</a>{i < h.tags.length - 1 && ', '}</>)}</p>}
+    </aside>
+    <div class="txt">
+      {blocks.slice(0, cut).map(b => b.k === 'h' ? <h2 class="disp">{b.v}</h2> : <Fragment set:html={fix(b.v)} />)}
+      {h.quote && <blockquote class="pull"><p><span class="q">“</span>{h.quote}<span class="q">”</span></p></blockquote>}
+      {blocks.slice(cut).map(b => b.k === 'h' ? (/^[«“"]/.test(b.v) ? <blockquote class="pull"><p>{b.v}</p></blockquote> : <h2 class="disp">{b.v}</h2>) : <Fragment set:html={fix(b.v)} />)}
+    </div>
+  </section>
+
+  {h.video.length > 0 && (
+  <section class="st-vid wrap">
+    {h.video.map(u => { const id = ytid(u); return id ? <div class="vbox" data-id={id}><button type="button" class="vplay" aria-label="Ver el vídeo"><img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" /><span class="ic" aria-hidden="true"></span></button></div> : <p><a class="tl" href={u}>Ver el vídeo</a></p>; })}
+  </section>)}
+
+  {(h.indice || h.temas_html) && (
+  <section class="st-notes wrap">
+    {h.indice && <div class="indice"><h2 class="disp">Índice rápido</h2><Fragment set:html={h.indice} /></div>}
+    {h.temas_html && <div class="temas"><h2 class="disp">Temas de los que hemos hablado</h2><Fragment set:html={fix(h.temas_html)} /></div>}
+  </section>)}
+
+  {fotos.length > 0 && (
+  <section class="st-gal wrap" aria-label="Fotografías">
+    {fotos.map((f, i) => <figure class={i === 0 ? 'w' : ''}><img src={f} alt="" loading="lazy" /></figure>)}
+  </section>)}
+
+  <nav class="st-more wrap" aria-label="Otras historias">
+    <h2 class="disp">Otras voces del archivo</h2>
+    <div class="pn">
+      {prev && <a href={`/${prev.slug}/`} class="card">{thumb(prev) && <img src={thumb(prev)} alt="" loading="lazy" />}<span><small>Anterior · {prev.section}</small><b>{prev.title.replace(/[“”«»"]/g, '')}</b></span></a>}
+      {next && <a href={`/${next.slug}/`} class="card">{thumb(next) && <img src={thumb(next)} alt="" loading="lazy" />}<span><small>Siguiente · {next.section}</small><b>{next.title.replace(/[“”«»"]/g, '')}</b></span></a>}
+    </div>
+    <a class="tl" href="/#voces">Todo el archivo</a>
+  </nav>
+</main>
+<script is:inline>
+{
+const p=document.querySelector('.aud');
+if(p){
+  const a=p.querySelector('audio'),b=p.querySelector('.listen-btn'),bar=p.querySelector('.bar i'),tm=p.querySelector('.time'),sp=p.querySelector('.sp'),dur=p.dataset.dur;
+  const f=s=>{s=Math.floor(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+  const fallback=()=>{ if(sp){sp.className='btn';sp.textContent='Escuchar en Spotify';b.replaceWith(sp);p.querySelector('.bar').remove();tm.remove();} };
+  if(!a){fallback();}else{
+  a.addEventListener('error',fallback);
+  b.addEventListener('click',()=>{ if(a.paused){a.play().catch(fallback)}else a.pause() });
+  a.addEventListener('play',()=>{b.setAttribute('aria-pressed','true');b.querySelector('.lb').textContent='Pausa'});
+  a.addEventListener('pause',()=>{b.setAttribute('aria-pressed','false');b.querySelector('.lb').textContent='Seguir escuchando'});
+  a.addEventListener('timeupdate',()=>{const d=a.duration||0;bar.style.width=(d?a.currentTime/d*100:0)+'%';tm.textContent=f(a.currentTime)+' / '+(d?f(d):dur)});
+  // el índice rápido salta al minuto
+  document.querySelectorAll('.indice li').forEach(li=>{const s=li.querySelector('strong');const m=s&&s.textContent.trim().match(/^(\d+):(\d\d)/);if(!m)return;
+    const t=+m[1]*60+ +m[2];const btn=document.createElement('button');btn.type='button';btn.className='ts';btn.textContent=s.textContent.trim();btn.setAttribute('aria-label','Escuchar desde el minuto '+btn.textContent);
+    btn.addEventListener('click',()=>{a.currentTime=t;a.play().catch(fallback);p.scrollIntoView({behavior:'smooth',block:'center'})});s.replaceWith(btn)});
+  }
+}
+document.querySelectorAll('.vbox').forEach(v=>v.querySelector('button').addEventListener('click',()=>{v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`}));
+}
+</script>
+</Base>

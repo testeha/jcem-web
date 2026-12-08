@@ -3,9 +3,16 @@
  "slug": "fama-sofas",
  "date": "2020-03-30",
  "section": "Empresas",
+ "sectionSlug": "empresas",
  "tags": [
-  "Podcast",
-  "Responsabilidad social"
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  }
  ],
  "description": "Hablamos con Félix López, de Fama Sofás, una fábrica de sofás de Yecla que hace mascarillas para los hospitales debido a la crisis del coronavirus",
  "excerpt": "Hablamos con Félix López, propietario de Fama Sofás. Una fábrica de sofás que, vista la demanda desde los hospitales por la crisis del coronavirus, y queriendo hacer algo útil, se han puesto a fabricar mascarillas y han conseguido sumar a otras empresas de Yecla, Murcia.",

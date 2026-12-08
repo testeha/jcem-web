@@ -3,11 +3,24 @@
  "slug": "recuerdos-de-toda-una-vida-dedicada-a-los-demas",
  "date": "2024-03-03",
  "section": "Tercer sector",
+ "sectionSlug": "tercer-sector",
  "tags": [
-  "Brasil",
-  "Exclusión social",
-  "Infancia",
-  "Podcast"
+  {
+   "name": "Brasil",
+   "slug": "brasil"
+  },
+  {
+   "name": "Exclusión social",
+   "slug": "exclusion-social"
+  },
+  {
+   "name": "Infancia",
+   "slug": "infancia"
+  },
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  }
  ],
  "description": "Una charla con Mayte-García-Monge, presidenta de la Fundación Promenor con motivo de su integración dentro de la Asociación Achalay",
  "excerpt": "Una charla con Mayte-García-Monge, presidenta de la Fundación Promenor con motivo de su integración dentro de la Asociación Achalay",

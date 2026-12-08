@@ -3,8 +3,12 @@
  "slug": "atlas-de-los-sonidos",
  "date": "2020-04-29",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "En el Atlas de los Sonidos, Carlos García nos trae una serie de pequeñas postales sonoras que suponen toda una experiencia sensorial.",
  "excerpt": "¿Quién dice que no podemos viajar en estos momentos? A través del Atlas de los Sonidos, Carlos García nos trae una serie de audios grabados a lo largo de diferentes viajes. Pequeñas postales sonoras que suponen toda una experiencia sensorial con la que desarrollar nuestra imaginación y creatividad.",

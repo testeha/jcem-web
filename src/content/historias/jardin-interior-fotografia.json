@@ -3,8 +3,12 @@
  "slug": "jardin-interior-fotografia",
  "date": "2020-04-23",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "Mediante una imagen imperfecta, sugerente, analógica, en blanco y negro pero llena de color, Juan Miguel Fernández nos comparte su pequeño jardín interior",
  "excerpt": "A través de una imagen imperfecta, sugerente, analógica, en blanco y negro pero llena de color, Juan Miguel Fernández nos comparte su pequeño jardín interior, ese lugar en el que todos buscamos refugiarnos en los momentos difíciles. Una invitación a seguir mirando hacia adelante, aunque sea a través de una lente.",

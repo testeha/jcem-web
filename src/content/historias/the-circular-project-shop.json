@@ -3,10 +3,20 @@
  "slug": "the-circular-project-shop",
  "date": "2020-05-18",
  "section": "Empresas",
+ "sectionSlug": "empresas",
  "tags": [
-  "Podcast",
-  "Responsabilidad social",
-  "Sostenibilidad"
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  },
+  {
+   "name": "Sostenibilidad",
+   "slug": "sostenibilidad"
+  }
  ],
  "description": "Paloma García es la propietaria de The Circular Project, un proyecto holístico alrededor de la moda sostenible. Hablamos con ella sobre consumo responsable.",
  "excerpt": "La industria de la moda es una de las que más recursos consume, más dinero mueve y más desigualdades provoca. Hablamos con Paloma García, propietaria de The Circular Project, un proyecto holístico alrededor de la moda sostenible en Madrid, sobre modelos de consumo, decrecimiento o responsabilidad social, entre otros muchos temas.",

@@ -3,9 +3,16 @@
  "slug": "lucio-fernandez",
  "date": "2020-03-02",
  "section": "Personas",
+ "sectionSlug": "personas",
  "tags": [
-  "Podcast",
-  "Responsabilidad social"
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  }
  ],
  "description": "Durante la entrevista Lucio Fernández condensa las ideas que cualquier empresario debería tener muy presentes si quiere apostar por hacer bien las cosas",
  "excerpt": "Durante la entrevista Lucio Fernández condensa las ideas que cualquier empresario debería tener muy presentes si quiere apostar por hacer bien las cosas.",

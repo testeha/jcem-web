@@ -3,10 +3,20 @@
  "slug": "mara-zabala",
  "date": "2020-02-20",
  "section": "Personas",
+ "sectionSlug": "personas",
  "tags": [
-  "Diversidad",
-  "Podcast",
-  "Responsabilidad social"
+  {
+   "name": "Diversidad",
+   "slug": "diversidad"
+  },
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  }
  ],
  "description": "Mara Zabala, profesional de la RSC, aúna en su trabajo y su faceta personal un objetivo: la inclusión de las personas con discapacidad",
  "excerpt": "Mara Zabala es una profesional de la Responsabilidad Social Corporativa que tiene un objetivo en su vida profesional y personal: la inclusión de las personas con discapacidad.",

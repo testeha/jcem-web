@@ -3,8 +3,12 @@
  "slug": "esther-pita",
  "date": "2020-03-25",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "Esther Pita, fotógrafa andaluza enamorada de Cabo de Gata, nos traslada a este lugar refugio en el Mediterráneo con su mirada y su voz.",
  "excerpt": "Cabo de Gata es ese lugar paraíso, refugio del cuerpo y la mente cuando queremos desconectar. Esther Pita, fotógrafa andaluza enamorada de este rincón nos traslada al Mediterráneo con su voz y su mirada.",

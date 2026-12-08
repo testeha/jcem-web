@@ -3,9 +3,16 @@
  "slug": "comunidad-de-sant-egidio",
  "date": "2020-04-06",
  "section": "Tercer sector",
+ "sectionSlug": "tercer-sector",
  "tags": [
-  "Exclusión social",
-  "Podcast"
+  {
+   "name": "Exclusión social",
+   "slug": "exclusion-social"
+  },
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  }
  ],
  "description": "La Comunidad de Sant'Egidio en Madrid continua estos días ofreciendo alimentos y apoyo a personas sin hogar, a familias y a mayores sin recursos",
  "excerpt": "Carlos Busto, de la Comunidad de Sant Egidio en Madrid, cuenta cómo continúan durante esta situación de emergencia ofreciendo alimentos y apoyo a personas sin hogar y a aquellas personas que no tienen a quien recurrir para pedir ayuda, o simplemente, compañía. ",

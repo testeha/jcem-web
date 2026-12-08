@@ -3,8 +3,12 @@
  "slug": "maria-vano",
  "date": "2020-04-04",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "María Vañó escribe poesías que hablan de un mundo íntimo y cotidiano, lleno de color. Aquí nos comparte un trocito de su libro \"La memoria de los cangrejos\"",
  "excerpt": "María Vañó es una poeta que construye imágenes llenas de colores y texturas. Poesías que hablan de un mundo íntimo y cotidiano en el que nos sumergimos con su voz, con la dulzura de sus palabras. Un volver a la tierra, a nuestros orígenes.",

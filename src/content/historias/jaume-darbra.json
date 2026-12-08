@@ -3,8 +3,12 @@
  "slug": "jaume-darbra",
  "date": "2020-04-01",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "Jaume Darbra es flautista profesional de música clásica y contemporánea. Para contrarrestar la agitación de estos momentos, nos trae una pieza de J.S.Bach",
  "excerpt": "Jaume Darbra es flautista profesional de música clásica y contemporánea. Para contrarrestar la agitación de estos momentos, nos comparte la tranquilidad y calma que le aporta el tercer movimiento de la Partita de Johann Sebastian Bach.",

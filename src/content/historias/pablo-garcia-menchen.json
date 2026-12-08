@@ -3,9 +3,16 @@
  "slug": "pablo-garcia-menchen",
  "date": "2019-11-25",
  "section": "Personas",
+ "sectionSlug": "personas",
  "tags": [
-  "Diversidad",
-  "Responsabilidad social"
+  {
+   "name": "Diversidad",
+   "slug": "diversidad"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  }
  ],
  "description": "Charlar con Pablo García Menchén, es disfrutar de una masterclass sobre la diversidad y el trabajo con personas con discapacidad.",
  "excerpt": "Pablo García Menchén lleva más de 12 años vinculado al trabajo con personas socialmente vulnerables, especialmente personas con discapacidad. Hoy es el Director de Comunicación en Fundación Adecco.",

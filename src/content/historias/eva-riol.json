@@ -3,8 +3,12 @@
  "slug": "eva-riol",
  "date": "2020-04-07",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "Eva Riol es una artista plástica que nos acerca un trozo del desierto de Mauritania para trasladarnos a su quietud y calma esta cuarentena",
  "excerpt": "Eva Riol es una artista plástica que nos acerca de la mano de Hawa a la cotidianidad de la vida en un barrio construido sobre dunas, a la quietud de los rincones recónditos y lejanos. Un trozo del desierto de Mauritania para trasladarnos a su calma esta cuarentena. ",

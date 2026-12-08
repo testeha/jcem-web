@@ -3,8 +3,12 @@
  "slug": "angel-camino-lamelas-vivir-al-servicio-de-la-comunidad",
  "date": "2024-08-26",
  "section": "Personas",
+ "sectionSlug": "personas",
  "tags": [
-  "Video"
+  {
+   "name": "Video",
+   "slug": "video"
+  }
  ],
  "description": "Hemos creado una página web y una serie de videos que sirven como recuerdo y homenaje de las diferentes etapas profesionales de la vida de Ángel Camino",
  "excerpt": "Con motivo de los 50 años de su ordenación como sacerdote dentro de la orden de San Agustin, hemos creado una página web y una serie de materiales audiovisuales que sirven como recuerdo y homenaje de las diferentes etapas profesionales de la vida de Ángel Camino.",

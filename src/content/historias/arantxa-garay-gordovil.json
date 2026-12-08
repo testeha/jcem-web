@@ -3,10 +3,20 @@
  "slug": "arantxa-garay-gordovil",
  "date": "2020-01-11",
  "section": "Personas",
+ "sectionSlug": "personas",
  "tags": [
-  "Diversidad",
-  "Podcast",
-  "Responsabilidad social"
+  {
+   "name": "Diversidad",
+   "slug": "diversidad"
+  },
+  {
+   "name": "Podcast",
+   "slug": "podcast"
+  },
+  {
+   "name": "Responsabilidad social",
+   "slug": "responsabilidad-social"
+  }
  ],
  "description": "Arantxa Garay-Gordovil, la persona adecuada para quien quiera acercarse al mundo de la discapacidad intelectual. Y una historia personal fuera de lo común",
  "excerpt": "Arantxa Garay-Gordovil es la persona adecuada para quien quiera acercarse al mundo de la discapacidad intelectual. Con una historia personal que se sale de lo común y un extenso perfil profesional dedicado a la innovación en el ámbito educativo, Arantxa trasmite mucho más que pasión por todo su trabajo.",

@@ -3,8 +3,12 @@
  "slug": "julen-garcia",
  "date": "2020-06-09",
  "section": "Archivo sonoro",
+ "sectionSlug": "archivo-sonoro-de-la-pandemia",
  "tags": [
-  "Pandemia"
+  {
+   "name": "Pandemia",
+   "slug": "pandemia"
+  }
  ],
  "description": "El saxofonista Julen García nos trae un single que ha tenido que esperar unos meses, pero que llega en el momento más oportuno.",
  "excerpt": "Julen García es un saxofonista que bebe del jazz y al que le encanta explorar nuevos sonidos y estilos musicales. En este single apuesta por ritmos latinos y el trap para compartir buen rollo y alegría.",
