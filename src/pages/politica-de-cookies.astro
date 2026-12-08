@@ -1,4 +1,35 @@
 ---
-import Legal from '../components/Legal.astro';
+import Base from '../layouts/Base.astro';
+import { CORREO } from '../lib/archivo.js';
+import '../styles/pages.css';
+// Reescrita el 08/12/2026 para la web estática (Astro en Vercel), sin cookies propias ni analítica.
 ---
-<Legal slug="politica-de-cookies" title="Política de cookies" />
+<Base title="Política de cookies · Juntos Cambiamos el Mundo" description="Esta web no usa cookies propias ni de analítica. Solo YouTube puede instalarlas si decides reproducir un vídeo.">
+<main class="pg"><section class="wrap">
+  <p class="kick">Información legal</p>
+  <h1 class="disp">Política de cookies</h1>
+  <div class="prose">
+    <p><strong>Resumen:</strong> esta web no instala cookies propias, no usa herramientas de analítica ni de publicidad y no te pide que aceptes nada. Solo si decides reproducir un vídeo, YouTube puede instalar las suyas.</p>
+
+    <h2>¿Qué son las cookies?</h2>
+    <p>Son pequeños archivos que una web guarda en tu navegador para recordar información sobre tu visita, como tus preferencias o tu recorrido por las páginas.</p>
+
+    <h2>Cookies propias</h2>
+    <p>Juntos Cambiamos el Mundo es un archivo de historias que se consulta sin registro. La web no crea cuentas, no tiene formularios y no guarda cookies propias.</p>
+
+    <h2>Contenido de terceros</h2>
+    <table><tbody>
+      <tr><td><strong>YouTube (Google)</strong></td><td>Los vídeos no se cargan hasta que pulsas el botón de reproducir. Entonces se abre el reproductor de youtube-nocookie.com, el modo de privacidad mejorada de YouTube, que puede instalar cookies propias de YouTube mientras ves el vídeo. Más información en la <a href="https://policies.google.com/technologies/cookies?hl=es" rel="noopener">política de cookies de Google</a>.</td></tr>
+      <tr><td><strong>Spotify</strong></td><td>Los enlaces «También disponible en Spotify» te llevan a la web de Spotify, que tiene su propia <a href="https://www.spotify.com/es/legal/cookies-policy/" rel="noopener">política de cookies</a>. Desde esta web no se carga nada de Spotify.</td></tr>
+      <tr><td><strong>Alojamiento</strong></td><td>La web se sirve desde Vercel, que no instala cookies en tu navegador al visitarla. Los audios, las fotos y las tipografías están alojados en la propia web.</td></tr>
+    </tbody></table>
+
+    <h2>Cómo gestionar las cookies</h2>
+    <p>Puedes ver y borrar las cookies desde la configuración de tu navegador: Chrome, Firefox, Safari o Edge permiten bloquearlas o eliminarlas en cualquier momento.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tienes cualquier duda sobre esta política, escríbenos a <a href={`mailto:${CORREO}`}>{CORREO}</a>.</p>
+    <p class="cnt">Última actualización: diciembre de 2026.</p>
+  </div>
+</section></main>
+</Base>

@@ -27,7 +27,7 @@
 .aud .listen-btn[aria-pressed=true] .ic{width:10px;height:13px;border:0;border-left:3px solid currentColor;border-right:3px solid currentColor}
 .aud .bar{height:2px;background:var(--line);border-radius:2px;overflow:hidden}
 .aud .bar i{display:block;height:100%;width:0;background:var(--mag);transition:width .8s linear}
-.aud .time{font:600 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap}
+.aud .time{font:600 15px "Archivo Variable",Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap}
 .aud .sp{font-size:15px;white-space:nowrap}
 
 /* cuerpo: columna de lectura con datos al margen */
@@ -44,7 +44,7 @@
 .txt h2{font-size:clamp(28px,3vw,40px);margin:1.6em 0 .6em}
 .txt ul{padding-left:1.1em}.txt li{margin-bottom:.4em}
 .pull{margin:clamp(28px,4vw,48px) 0;padding:0}
-.txt .pull p{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,48px);line-height:1.02;font-stretch:72%;text-transform:uppercase;text-wrap:balance;margin:0}
+.txt .pull p{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,48px);line-height:1.02;font-stretch:72%;text-transform:uppercase;text-wrap:balance;margin:0}
 .pull .q{color:var(--mag)}
 
 .st-vid{margin-top:clamp(32px,5vw,64px);display:grid;gap:20px}
@@ -61,7 +61,7 @@
 .indice ul{list-style:none;margin:0;padding:0}
 .indice li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:baseline;border-top:1px solid var(--line);padding:10px 0;font-size:16px;line-height:1.45}
 .indice li p{margin:0;display:contents}
-.indice strong,.indice .ts{font:700 17px Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--mag-ink)}
+.indice strong,.indice .ts{font:700 17px "Archivo Variable",Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--mag-ink)}
 .indice .ts{background:none;border:0;padding:4px 0;cursor:pointer;text-align:left;min-height:32px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;transition:text-decoration-color .8s var(--ease)}
 .indice .ts:hover{text-decoration-color:currentColor}
 .temas{align-self:start;position:sticky;top:calc(var(--hh,104px) + 24px)}
@@ -83,7 +83,7 @@
 .card img{width:120px;aspect-ratio:1;object-fit:cover;border-radius:var(--r);filter:grayscale(1);transition:filter 1.2s var(--ease)}
 .card:hover img{filter:none}
 .card small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
-.card b{font-family:Archivo,sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.12;font-stretch:80%;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card b{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.12;font-stretch:80%;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card:hover b{color:var(--mag-ink)}
 
 @media(max-width:900px){
@@ -109,7 +109,7 @@
 .lcards a{display:block;text-decoration:none;border-top:1px solid var(--line);padding-top:14px}
 .lcards img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);margin-bottom:12px}
 .lcards small{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
-.lcards b{display:block;font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:22px;line-height:1.15;transition:color .8s var(--ease)}
+.lcards b{display:block;font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:22px;line-height:1.15;transition:color .8s var(--ease)}
 .lcards .d{display:block;font-size:15px;line-height:1.5;color:var(--mute);margin-top:8px}
 .lcards a:hover b{color:var(--mag-ink)}
 @media(max-width:600px){.lcards{grid-template-columns:minmax(0,1fr)}}

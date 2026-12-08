@@ -34,6 +34,7 @@ const durTxt = dur.length ? `${dur[0]}:${dur[1].padStart(2, '0')}` : '';
 // agrupa las tarjetas de enlace (image-box de Elementor) seguidas en un solo bloque
 const blocks = (h.blocks || []).reduce((acc, b) => { if (b.k === 'card') { const l = acc[acc.length - 1]; if (l && l.k === 'cards') l.v.push(b.v); else acc.push({ k: 'cards', v: [b.v] }); } else acc.push(b); return acc; }, []);
 const cut = Math.min(2, blocks.length);
+const POSTER = {'d8iO-0-vNxY':'/img/v-doc.webp','qbS-jZCoijo':'/img/v-50.webp','KhUaiU5NYe4':'/img/vf-21.webp','YRNt6UHO7rc':'/img/vf-28.webp','4CMOLw45FeE':'/img/vf-29.webp'};
 const ytid = (u) => (u.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
 const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IMG[x.slug]}.webp` : pic(x);
 ---
@@ -73,7 +74,7 @@ const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IM
 
   {h.video.length > 0 && (
   <section class="st-vid wrap">
-    {h.video.map(u => { const id = ytid(u); return id ? <div class="vbox" data-id={id}><button type="button" class="vplay" aria-label="Ver el vídeo"><img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" /><span class="ic" aria-hidden="true"></span></button></div> : <p><a class="tl" href={u}>Ver el vídeo</a></p>; })}
+    {h.video.map(u => { const id = ytid(u); return id ? <div class="vbox" data-id={id}><button type="button" class="vplay" aria-label="Ver el vídeo"><img src={POSTER[id] || hero} alt="" loading="lazy" /><span class="ic" aria-hidden="true"></span></button></div> : <p><a class="tl" href={u}>Ver el vídeo</a></p>; })}
   </section>)}
 
   {(h.indice || h.temas_html) && (

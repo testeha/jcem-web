@@ -11,7 +11,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Karla,syste
 img{display:block;max-width:100%}
 a{color:inherit;transition:color .8s var(--ease),text-decoration-color .8s var(--ease)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
-.disp{font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;line-height:1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.disp{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-stretch:80%;line-height:1;letter-spacing:-.01em;text-wrap:balance;margin:0}
 .hand{font-family:Caveat,cursive;font-weight:700}
 a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .tl{font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:var(--line);display:inline-block;padding:10px 0}
@@ -38,7 +38,7 @@ header nav a.cta:hover{border-color:var(--mag-ink)}
 /* fotos de la historia, a lo documental: texto breve, foto grande y un detalle */
 .shots{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.3fr) minmax(0,1fr);gap:clamp(16px,2.6vw,36px);align-items:start;margin-top:clamp(24px,3vw,40px)}
 .shots .note{align-self:end;font-size:16px;max-width:22em}
-.shots .note b{display:block;font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(22px,1.9vw,28px);line-height:1.1;margin-bottom:10px}
+.shots .note b{display:block;font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(22px,1.9vw,28px);line-height:1.1;margin-bottom:10px}
 .shots img{border-radius:var(--r);width:100%;object-fit:cover;filter:grayscale(1) contrast(.95);transition:filter 1.2s var(--ease)}
 .shots .big{aspect-ratio:3/2}.shots .det{aspect-ratio:4/3}
 .shots a:hover img,.shots img:hover{filter:none}
@@ -59,7 +59,7 @@ header nav a.cta:hover{border-color:var(--mag-ink)}
 .sig:hover b{color:var(--mag-ink)}
 .shots figure{margin:0}.shots figure img{display:block}
 .shots .side{align-self:stretch;display:flex;flex-direction:column}
-.say .count{display:block;text-align:right;margin-top:auto;padding-top:10px;font:800 12px/1 Archivo,sans-serif;font-stretch:90%;letter-spacing:.06em;opacity:.7}
+.say .count{display:block;text-align:right;margin-top:auto;padding-top:10px;font:800 12px/1 "Archivo Variable",Archivo,sans-serif;font-stretch:90%;letter-spacing:.06em;opacity:.7}
 /* el gesto: la frase se posa al entrar en su pantalla */
 .js .say blockquote{opacity:0;transform:translateY(10px);transition:opacity 1.4s var(--ease),transform 1.4s var(--ease)}
 .js .say.in blockquote{opacity:1;transform:none}
@@ -82,7 +82,7 @@ header nav a.cta:hover{border-color:var(--mag-ink)}
 ul.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .list li{border-bottom:1px solid var(--line)}
 .list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:20px 0;text-decoration:none}
-.list .n{font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(28px,3.6vw,50px);line-height:1;transition:color .8s var(--ease)}
+.list .n{font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(28px,3.6vw,50px);line-height:1;transition:color .8s var(--ease)}
 .list .meta{font-size:15px;color:var(--mute);text-align:right;white-space:nowrap}
 .list .t{grid-column:1/-1;color:var(--mute);font-size:16px;max-width:52em}
 .list a:hover .n{color:var(--mag-ink)}
@@ -99,10 +99,10 @@ ul.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 .ep .ph img{width:100%;height:100%;object-fit:cover;object-position:38% 30%;filter:grayscale(1);transition:filter 1.2s var(--ease)}
 .ep:hover .ph img{filter:none}
 .ep .tx{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
-.eyebrow{font:800 13px/1 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mag-ink);margin:0 0 14px}
+.eyebrow{font:800 13px/1 "Archivo Variable",Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mag-ink);margin:0 0 14px}
 .ep h3{font-size:clamp(34px,4.4vw,64px);margin:0 0 22px}
 .host{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--rosa);display:grid;place-items:center;overflow:hidden;font:800 16px Archivo,sans-serif;color:var(--mag-ink)}
+.av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--rosa);display:grid;place-items:center;overflow:hidden;font:800 16px "Archivo Variable",Archivo,sans-serif;color:var(--mag-ink)}
 .av img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
 .host b{display:block;font-size:17px;color:var(--ink)}.host span{color:var(--mute);font-size:15px}
 .ep .listen{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;border-top:1px solid var(--line);padding-top:18px}
@@ -116,7 +116,7 @@ ul.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
 /* resto de episodios, en filas con filete */
 .tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;list-style:none;margin:0;padding:0;counter-reset:t 1}
 .tracks li{counter-increment:t;border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:auto 52px minmax(0,1fr);gap:16px;align-items:center}
-.tracks li::before{content:counter(t,decimal-leading-zero);color:var(--mag-ink);font:800 14px Archivo,sans-serif;min-width:2ch}
+.tracks li::before{content:counter(t,decimal-leading-zero);color:var(--mag-ink);font:800 14px "Archivo Variable",Archivo,sans-serif;min-width:2ch}
 .tracks b{display:block;font-size:17px;color:var(--ink)}
 .tracks span{color:var(--mute);font-size:15px}
 .tracks .av span{color:inherit;font-size:16px}
@@ -159,7 +159,7 @@ button.play:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 /* temas */
 .themes{padding:clamp(64px,9vw,120px) 0}
 .themes p{color:var(--mute);margin:0 0 18px}
-.tw{display:flex;flex-wrap:wrap;gap:0 .45em;font-family:Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(32px,5vw,74px);line-height:1.1}
+.tw{display:flex;flex-wrap:wrap;gap:0 .45em;font-family:"Archivo Variable",Archivo,sans-serif;font-weight:600;font-stretch:80%;font-size:clamp(32px,5vw,74px);line-height:1.1}
 .tw a{text-decoration:none}
 .tw span{color:var(--mag)}
 .tw a:hover{color:var(--mag-ink)}
