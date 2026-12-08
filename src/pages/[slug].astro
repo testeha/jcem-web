@@ -37,7 +37,7 @@ const cut = Math.min(2, blocks.length);
 const ytid = (u) => (u.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
 const thumb = (x) => IMG[x.slug] && has(`/img/${IMG[x.slug]}.webp`) ? `/img/${IMG[x.slug]}.webp` : pic(x);
 ---
-<Base title={`${title} · Juntos Cambiamos el Mundo`} description={h.description || h.excerpt}>
+<Base image={hero} title={`${h.seoTitle || title} · Juntos Cambiamos el Mundo`} description={h.description || h.excerpt}>
 <main class="st">
   <section class="st-open wrap">
     <p class="kick"><a href={`/categoria/${h.sectionSlug}/`}>{h.section}</a> · {fecha}</p>
